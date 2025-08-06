@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>The Quietest Moments</title>
+<style>
+    body {
+      background-color: #fdfaf6;
+      font-family: 'Georgia', serif;
+      text-align: center;
+      padding: 60px 20px;
+      color: #3c2f2f;
+    }
+    input[type="text"] {
+      padding: 10px;
+      font-size: 18px;
+      width: 220px;
+      margin-top: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #3c2f2f;
+      color: white;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .screen {
+      display: none;
+      margin-top: 40px;
+    }
+    .visible {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+<div class="screen visible" id="screen1">
+<h2>This is your first clue</h2>
+<p>Before the U.S. and China finish arguing over that little scrolling app we all pretend we’re too cool to use...<br/>
+    I left something under a certain bear enjoying a moment.<br/>
+    Hidden in plain sight, like a good mystery should be.</p>
+<input id="firstInput" placeholder="Enter the word..." type="text"/>
+<button onclick="checkFirst()">Submit</button>
+</div>
+<div class="screen" id="screen2">
+<h2>Your Final Clue</h2>
+<p>Take only the first letter and the first name<br/>
+    from the man who wore radish earrings<br/>
+    and printed <em>The Quibbler</em>.<br/>
+    (Yes  Luna’s father.)</p>
+<p>The answers are in order. First to last.</p>
+<p>Now, follow this link to the <em>language of flowers</em>:<br/>
+    👉 <a href="https://www.almanac.com/flower-meanings-language-flowers" target="_blank">almanac.com</a></p>
+<p>You don’t need to decode what the meanings say.<br/>
+<strong>Just find the flowers that match.</strong><br/>
+    Then say their names aloud.<br/>
+    The <strong>first letter</strong> of each will lead you somewhere quiet, and warm, and waiting.</p>
+<ul style="list-style: none; padding: 0;">
+<li>• Humility, Piety</li>
+<li>• Love, I love you</li>
+<li>• Courage, Devotion</li>
+<li>• Adoration</li>
+<li>• Forever mine</li>
+<li>• Affection, also Grief</li>
+</ul>
+<input id="finalInput" placeholder="Type the name..." type="text"/>
+<button onclick="checkFinal()">Submit</button>
+</div>
+<div class="screen" id="screen3">
+<h3>You’ve Found the Place</h3>
+<p>If you’ve made it here… thank you.<br/>
+But this was never really about riddles or clues.</p>
+<p>It was just my quiet way of saying:<br/>
+I love you  always have, always will.<br/>
+Mi reina. Mi vida.<br/>
+My hyrax princess.</p>
+<p>If you choose not to come, I’ll understand .<br/>
+You don’t owe me anything.<br/>
+Your peace matters more than my hope. I’ll still love you, from wherever you are,<br/>
+and I’ll carry no regret   only gratitude<br/>
+that we ever shared something worth missing.</p>
+<p><em>Always yours, in the quiet way,</em></p>
+<h3>August 6 and 7
+5:00 PM
+9:00 PM</h3>
+<p></p>
+<div style="margin-top: 40px;">
+<img src="ae4a5ac0-8415-401d-a599-fc5a1f4c4916.png" style="max-width: 90%; margin-bottom: 20px;"/><br/>
+<img src="24f3aa35-e89b-43dc-b4ba-18d2344cec00.png" style="max-width: 90%; margin-bottom: 20px;"/><br/>
+<img src="637a91ae-6da3-4e39-8ace-afb3f1a18087.png" style="max-width: 90%;"/>
+</div>
+<script>
+    function checkFirst() {
+      const input = document.getElementById('firstInput').value.trim().toLowerCase();
+      if (input === 'cafe') {
+        document.getElementById('screen1').classList.remove('visible');
+        document.getElementById('screen1').classList.add('screen');
+        document.getElementById('screen2').classList.remove('screen');
+        document.getElementById('screen2').classList.add('visible');
+      } else {
+        alert('Try again...');
+      }
+    }
+
+    function checkFinal() {
+      const input = document.getElementById('finalInput').value.trim().toLowerCase();
+      if (input === 'xpressa') {
+        document.getElementById('screen2').classList.remove('visible');
+        document.getElementById('screen2').classList.add('screen');
+        document.getElementById('screen3').classList.remove('screen');
+        document.getElementById('screen3').classList.add('visible');
+      } else {
+        alert('Not quite  try again...');
+      }
+    }
+  </script>
+</div></body>
+</html>
